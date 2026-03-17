@@ -1,5 +1,5 @@
 # Cinematic Playground — Unity (URP)
-A cinematic scene built with Unity's Universal Render Pipeline from a GameDev.tv course, exploring cutscene creation, Timeline animations, and cinematic camera techniques.
+A cinematic scene built with Unity's Universal Render Pipeline, exploring cutscene creation, Timeline animations, and cinematic camera techniques.
 
 ## 🎬 Video
 https://drive.google.com/file/d/1d6IMqC9H9_l7GPXN2FlFF0RAftKq05-h/view?usp=sharing
